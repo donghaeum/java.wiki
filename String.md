@@ -18,7 +18,7 @@ System.out.println(s.equalsIgnoreCase(s1)); // true
 String str = "배새연";		// int a = 10
 str.replace("배","임");	        // int c = a+20
 System.out.println(str);	// System.out.println(a);
-// 배새연
+                                // 배새연
 ```
 - concatenation, String 타입을 만나는 순간 String 타입이 된다.
 ```
