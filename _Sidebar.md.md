@@ -11,7 +11,7 @@
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 - [주석](https://github.com/donghaeum/java/wiki/%EC%A3%BC%EC%84%9D)
 - [Package](https://github.com/donghaeum/java/wiki/Package)
-- [Type]((https://github.com/donghaeum/java/wiki/Type)
+- [Type](https://github.com/donghaeum/java/wiki/Type)
 - [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
 - [Main](https://github.com/donghaeum/java/wiki/Main)
 - [New](https://github.com/donghaeum/java/wiki/New)
@@ -23,7 +23,7 @@
 - [Class](https://github.com/donghaeum/java/wiki/Class)
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 - [If문](https://github.com/donghaeum/java/wiki/If)
-- [String]((https://github.com/donghaeum/java/wiki/String)
+- [String](https://github.com/donghaeum/java/wiki/String)
 
 
 
