@@ -1,5 +1,5 @@
 ### this/super 키워드
-- this 자기 자신의 클래스에서 자기자신의 레퍼런스를
+- this 자기 자신의 클래스에서 자기자신의 refernce를
     가리킬 때 사용하는 키워드
 ```
 People p = new People();
