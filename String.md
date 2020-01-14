@@ -9,8 +9,8 @@
 - String s = new String("음동하"); // 참조타입
 - String s1 =  "음동하"; // 기본타입
 ```
-System.out.println(s==s1); // false
-System.out.println(s.equals(s1)); // true
+System.out.println(s==s1);                  // false
+System.out.println(s.equals(s1));           // true
 System.out.println(s.equalsIgnoreCase(s1)); // true
 ```
 - immutable, 다시 할당할 때 까지
