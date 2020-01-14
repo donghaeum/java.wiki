@@ -12,4 +12,10 @@ class People {
     private String name;
     public setName(String name){
        this.name = name;
+    }
+}
 ```
+  - super는 자식에서 부모를 가리키는 레퍼런스
+  - super는 부모의 생성자를 호출할 수 있다.
+  - super는 부모의 멤버필드와 멤버 메소드를 접근할 수 있다.
+  - super는 자식에서 부몬의 생성자를 호출할 수 있다.
