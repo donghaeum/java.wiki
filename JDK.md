@@ -1,4 +1,4 @@
-## IDK
+## JDK
 
 * openjdk : 무료 
   - Download link : https://github.com/ojdkbuild/ojdkbuild / https://jdk.java.net/java-se-ri/8
