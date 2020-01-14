@@ -10,7 +10,7 @@
 - [If문](https://github.com/donghaeum/java/wiki/If)
 - [Inheritance](https://github.com/donghaeum/java/wiki/Inheritance)
 - [Main](https://github.com/donghaeum/java/wiki/Main)
-- [member field](https://github.com/donghaeum/java/wiki/member-field
+- [member field](https://github.com/donghaeum/java/wiki/member-field)
 - [Method](https://github.com/donghaeum/java/wiki/Method)
 - [New](https://github.com/donghaeum/java/wiki/New)
 - [OOP](https://github.com/donghaeum/java/wiki/OOP)
