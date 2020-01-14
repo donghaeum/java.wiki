@@ -16,14 +16,14 @@ System.out.println(s.equalsIgnoreCase(s1)); // true
 - immutable, 다시 할당할 때 까지
 ```
 String str = "배새연";		// int a = 10
-str.replace("배","임");	// int c = a+20
+str.replace("배","임");	        // int c = a+20
 System.out.println(str);	// System.out.println(a);
 // 배새연
 ```
 - concatenation, String 타입을 만나는 순간 String 타입이 된다.
 ```
 System.out.println(1+2+3+"유창용"); 	// 6유창용
-System.out.println("유창용"+1+2);		// 유창용12
+System.out.println("유창용"+1+2);	// 유창용12
 System.out.println("유창용"+1+(2+3));	// 유창용15
 System.out.println(1+"유창용"+2+3);	// 1유창용23
 System.out.println((1+2)+3+"유창용");	// 6유창용
