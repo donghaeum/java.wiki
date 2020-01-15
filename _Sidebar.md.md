@@ -35,8 +35,6 @@
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
 
-- [New](https://github.com/donghaeum/java/wiki/New)
-
 - [PBV, PBR](https://github.com/donghaeum/java/wiki/PBV,-PBR)
 
 - [Parameter, Argument](https://github.com/donghaeum/java/wiki/Parameter,-Argument)
