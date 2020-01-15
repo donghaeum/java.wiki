@@ -34,7 +34,6 @@ Java의 데이터 타입에는 크게 기본타입(primitive type)과 참조 타
 * `enum`  -  열거형 (값을 저장하는 타입)
 
 ex)
-
 ```
 int a = 10;
 System.out.println(a); // 10
