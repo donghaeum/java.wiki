@@ -26,6 +26,12 @@
 
   - [If 문](https://github.com/donghaeum/java/wiki/If)
 
+  - [for 문](https://github.com/donghaeum/java/wiki/for-%EB%AC%B8)
+
+  - [while 문](https://github.com/donghaeum/java/wiki/while-%EB%AC%B8)
+  
+  - [do~while 문](https://github.com/donghaeum/java/wiki/do-~-while-%EB%AC%B8)
+
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
