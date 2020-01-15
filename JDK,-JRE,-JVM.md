@@ -4,7 +4,7 @@
 
 * [**openjdk-github**](https://github.com/ojdkbuild/ojdkbuild)
 * [**openjdk-java**](https://jdk.java.net/java-se-ri/8)
-* oraclejdk
+* [**oraclejdk**](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 ## JRE
 
