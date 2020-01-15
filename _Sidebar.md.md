@@ -36,8 +36,6 @@
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
 
-- [Type](https://github.com/donghaeum/java/wiki/Type)
-
 - [New](https://github.com/donghaeum/java/wiki/New)
 
 - [Method](https://github.com/donghaeum/java/wiki/Method)
