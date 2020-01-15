@@ -14,3 +14,9 @@
 
 **JVM(Java Virtual Machine)** 이란 사용자가 Java 파일을 생성한 후 JDK의 컴파일을 거쳐 바이트코드(.class)가 되어 JVM을 거치면 컴퓨터가 사용할 수 있는 기계언어로 변경해주는 역할을 합니다.
 
+### Path 설정
+
+* `C:\Program Files\ojdkbuild\java-1.8.0-openjdk-1.8.0.232-2\bin` -> JAVA_HOME 으로 저장
+
+* Path 에 `%JAVA_HOME%\bin` / `%JAVA_HOME%\jre\bin` 추가
+
