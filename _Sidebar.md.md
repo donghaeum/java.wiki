@@ -18,7 +18,7 @@
 - [Method](https://github.com/donghaeum/java/wiki/Method)
 - [PBV, PBR](https://github.com/donghaeum/java/wiki/PBV,-PBR)
 - [Parameter, Argument](https://github.com/donghaeum/java/wiki/Parameter,-Argument)
-- [접근 제한자](https://github.com/donghaeum/java/wiki/Access-Modifier)
+- [Access Modifier](https://github.com/donghaeum/java/wiki/Access-Modifier)
 - [member field](https://github.com/donghaeum/java/wiki/member-field)
 - [Class](https://github.com/donghaeum/java/wiki/Class)
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
