@@ -35,6 +35,8 @@
 
   - [문자열](https://github.com/donghaeum/java/wiki/String)
 
+  - [배열](https://github.com/donghaeum/java/wiki/%EB%B0%B0%EC%97%B4)
+
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
@@ -51,7 +53,6 @@
 
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 
-- [String](https://github.com/donghaeum/java/wiki/String)
 
 
 
