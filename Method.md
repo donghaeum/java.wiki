@@ -22,7 +22,7 @@ public 리턴자료형 메소드명(입력자료형1 입력변수1, 입력자료
 ```
 int count(){
   int cup = 1000/100;
-    return cup;
+  return cup;
 }
 ```
 ```
