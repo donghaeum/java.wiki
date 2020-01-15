@@ -15,22 +15,30 @@
 
   <img width=400 src=https://base.imgix.net/files/base/ebm/electronicdesign/image/2019/03/electronicdesign_5561_hof_gosling_595x335.png>
 
+### **HelloWorld 만들기** 
 
-### HelloWorld
-HelloWorld.java 파일을 만들고
+* HelloWorld.java 파일을 만들고
 
-javac HelloWorld.java -> HelloWorld.class 실행파일(Bytecode)
+* javac HelloWorld.java -> HelloWorld.class 실행파일(Bytecode)
 
-실행 java HelloWorld(.class)
+* 실행 java HelloWorld(.class)
 
 
 
 ### 함수형 프로그래밍(functional programming) 지원[JDK8/JDK1.8]
+----
 - 람다식
+
     - filtering
+
     - mapping
+
     - 집계
+
 - 변수 값이 변하지 않고 처리된다.
+
 - 한방향으로 진행된다.
+
 - 대용량 데이터 처리를 하기위해서
+
 - multi threading을 사용할 수 있다.
