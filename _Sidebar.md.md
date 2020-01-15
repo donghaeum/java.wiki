@@ -4,15 +4,18 @@
 - [IDE](https://github.com/donghaeum/java/wiki/IDE)
   - [eclipse](https://github.com/donghaeum/java/wiki/Eclipse)
 - [자바 동작 원리](https://github.com/donghaeum/java/wiki/Java-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
+  - [Main 메소드](https://github.com/donghaeum/java/wiki/Main-%EB%A9%94%EC%86%8C%EB%93%9C)
+  - [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
+  - [주석](https://github.com/donghaeum/java/wiki/%EC%A3%BC%EC%84%9D)
 - [OOP](https://github.com/donghaeum/java/wiki/OOP)
   - [Encapsulation](https://github.com/donghaeum/java/wiki/Encapsulation)
   - [Inheritance](https://github.com/donghaeum/java/wiki/Inheritance)
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
-- [주석](https://github.com/donghaeum/java/wiki/%EC%A3%BC%EC%84%9D)
+
 - [Package](https://github.com/donghaeum/java/wiki/Package)
 - [Type](https://github.com/donghaeum/java/wiki/Type)
-- [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
-- [Main](https://github.com/donghaeum/java/wiki/Main)
+
+
 - [New](https://github.com/donghaeum/java/wiki/New)
 - [Method](https://github.com/donghaeum/java/wiki/Method)
 - [PBV, PBR](https://github.com/donghaeum/java/wiki/PBV,-PBR)
