@@ -1,4 +1,4 @@
-### 은닉성(encapsulation)
+## 은닉성(Encapsulation)
 
 - member field private, member method public
 ```
