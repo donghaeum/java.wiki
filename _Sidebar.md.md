@@ -31,6 +31,8 @@
   
   - [do~while 문](https://github.com/donghaeum/java/wiki/do-~-while-%EB%AC%B8)
 
+- [자료형](https://github.com/donghaeum/java/wiki/자료형)
+
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
