@@ -18,19 +18,20 @@ public 리턴자료형 메소드명(입력자료형1 입력변수1, 입력자료
 
 return 값이 있는 경우
 ```
-  int count(){
-    int cup = 1000/100;
-      return cup;
-    }
-
-    int count(){
-      return 1;
-    }
+int count(){
+  int cup = 1000/100;
+    return cup;
+}
+```
+```
+int count(){
+  return 1;
+}
 ```
 
 return 값이 없는 경우
 ```
-  void isSarangOK(){
-    System.out.println("...");
-    }
+void isSarangOK(){
+  System.out.println("...");
+}
 ```
