@@ -13,6 +13,6 @@
 ## OOP의 3대 특징
 - **은닉성(encapsulation)**  : member field private, member method private
 - **상속성(inheritance)**    : 부모에 있는 member를 물려 받는 것
-- **다형성(polymorphism)**   : 다양한 형태를 나타내는 성질, 부모에 있는 메소드가 자식의 형태에 따라 
- 
-  다양하게 호출되는 것
+- **다형성(polymorphism)**   : 다양한 형태를 나타내는 성질, 부모에 있는 메소드가 자식의 형태에 
+
+  따라 다양하게 호출되는 것
