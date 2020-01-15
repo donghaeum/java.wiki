@@ -22,6 +22,10 @@
 
   - [Inheritance](https://github.com/donghaeum/java/wiki/Inheritance)
 
+- [제어문](https://github.com/donghaeum/java/wiki/%EC%A0%9C%EC%96%B4%EB%AC%B8)
+
+  - [If 문](https://github.com/donghaeum/java/wiki/If)
+
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
@@ -43,8 +47,6 @@
 - [Class](https://github.com/donghaeum/java/wiki/Class)
 
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
-
-- [If문](https://github.com/donghaeum/java/wiki/If)
 
 - [String](https://github.com/donghaeum/java/wiki/String)
 
