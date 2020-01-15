@@ -1,10 +1,13 @@
 ### 접근제한자(access modifier)
-```
-private		- : 같은 클래스 내에서만 접근 가능
-(default)	  : 같은 패키지 내에서만 접근 가능
-protected	# : 상속 O public, 상속 X default
-public		+ : 모든 곳에서 접근이 가능
-```
+
+* `private	-` : 같은 클래스 내에서만 접근 가능
+
+* `(default)`	  : 같은 패키지 내에서만 접근 가능
+
+* `protected	#`: 상속 O public, 상속 X default
+
+* `public		+` : 모든 곳에서 접근이 가능
+
 ```
 package com.medici.testa;
 public class A(
