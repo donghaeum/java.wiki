@@ -8,7 +8,7 @@
 
 ## JRE
 
-**JRE(Java Runtime Environment)** 란 Java 실행 환경입니다. Java 파일 실행을 위한 환경이며 JVM이 실행되도록 도와 주는 역할을 합니다. 만약 자바 개발이 필요없고 실행만을 원한다면 JRE만 설치하고 Java 파일을 실행하면 됩니다. (JRE 설치 시  JVM도 설치된다.
+**JRE(Java Runtime Environment)** 란 Java 실행 환경입니다. Java 파일 실행을 위한 환경이며 JVM이 실행되도록 도와 주는 역할을 합니다. 만약 자바 개발이 필요없고 실행만을 원한다면 JRE만 설치하고 Java 파일을 실행하면 됩니다. (JRE 설치 시  JVM도 설치된다.)
 
 ## JVM
 
