@@ -12,8 +12,8 @@
 
 - package명+클래스
 
-  import edu.medici.magic.OddMagicSquare 
+  `import edu.medici.magic.OddMagicSquare` 
 
 - 패키지에 있는 클래스를 다 가져오고 싶으면 *를 사용한다.
  
-  import edu.medici.magic.*;
+  `import edu.medici.magic.*;`
