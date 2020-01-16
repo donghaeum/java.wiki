@@ -43,27 +43,13 @@
 
 - [Package](https://github.com/donghaeum/java/wiki/Package)
 
-- [PBV PBR](https://github.com/donghaeum/java/wiki/PBV---PBR)
-
-- [Parameter, Argument](https://github.com/donghaeum/java/wiki/Parameter,-Argument)
-
 - [접근 제한자](https://github.com/donghaeum/java/wiki/%EC%A0%91%EA%B7%BC-%EC%A0%9C%ED%95%9C%EC%9E%90)
-
-- [member field](https://github.com/donghaeum/java/wiki/member-field)
 
 - [Class](https://github.com/donghaeum/java/wiki/Class)
 
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 
-- [Block 변수](https://github.com/donghaeum/java/wiki/Block-%EB%B3%80%EC%88%98)
-
-- [Break Continue](https://github.com/donghaeum/java/wiki/Break---Continue)
-
 - [Copy](https://github.com/donghaeum/java/wiki/Copy)
-
-- [Enhanced for](https://github.com/donghaeum/java/wiki/Enhanced-for)
-
-- [This Super](https://github.com/donghaeum/java/wiki/This---Super)
 
 - [Wrapper Class](https://github.com/donghaeum/java/wiki/Wrapper-Class)
 
