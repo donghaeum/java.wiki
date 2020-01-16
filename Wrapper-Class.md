@@ -13,3 +13,9 @@
  Float,
  Double 
 ```
+
+### Integer.parseInt(String str);
+
+- 문자열을 int형으로 변환할때 사용하는 Wrapper class 메소드 
+
+- `int passwd = Integer.parseInt("12345");`
