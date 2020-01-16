@@ -33,7 +33,7 @@
 
 - [자료형](https://github.com/donghaeum/java/wiki/자료형)
 
-  - [문자열](https://github.com/donghaeum/java/wiki/String)
+  - [문자열](https://github.com/donghaeum/java/wiki/%EB%AC%B8%EC%9E%90%EC%97%B4)
 
   - [배열](https://github.com/donghaeum/java/wiki/%EB%B0%B0%EC%97%B4)
 
