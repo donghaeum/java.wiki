@@ -1,8 +1,11 @@
 ## Static / non-Static
 
-- staic 
+- **staic** 
+
   - 객체를 생성하지 않고 바로 사용할 수 있다.
-- non-static
+
+- **non-static**
+
   - 객체를 생성해야 사용할 수 있다. 
 
 - non-static에서는 static을 사용할 수 있지만,
