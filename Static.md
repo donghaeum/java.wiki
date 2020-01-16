@@ -1,10 +1,10 @@
 ## Static / non-Static
 
-- **staic** 
+### **Staic** 
 
   - 객체를 생성하지 않고 바로 사용할 수 있다.
 
-- **non-static**
+### **non-Static**
 
   - 객체를 생성해야 사용할 수 있다. 
 
