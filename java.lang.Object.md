@@ -1,6 +1,6 @@
 ## java.lang.Object 의 4대 메소드
 
-- boolean equals(Object o) : 객체끼리 같은지를 판단할때 사용하는 메소드
+- `boolean equals(Object o)` : 객체끼리 같은지를 판단할때 사용하는 메소드
 
 ```
    A a = new A();
