@@ -20,6 +20,8 @@
    객체의 해쉬코드를 가져오는 메소드
 
 - `Class getClass();` 
-   객체의 package명+클래스이름 을 가져오는 클래스 타입의 메소드 
+   객체의 package명+클래스이름 을 가져오는 
+
+  클래스 타입의 메소드 
 
   ` edu.medici.magic.OddMagicSqaure`
