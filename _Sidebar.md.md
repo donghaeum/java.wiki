@@ -21,6 +21,8 @@
 
   - [생성자](https://github.com/donghaeum/java/wiki/%EC%83%9D%EC%84%B1%EC%9E%90)
 
+- [Class](https://github.com/donghaeum/java/wiki/Class)
+
 - [제어문](https://github.com/donghaeum/java/wiki/%EC%A0%9C%EC%96%B4%EB%AC%B8)
 
   - [If 문](https://github.com/donghaeum/java/wiki/If-%EB%AC%B8)
@@ -45,13 +47,9 @@
 
 - [접근 제한자](https://github.com/donghaeum/java/wiki/%EC%A0%91%EA%B7%BC-%EC%A0%9C%ED%95%9C%EC%9E%90)
 
-- [Class](https://github.com/donghaeum/java/wiki/Class)
-
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 
 - [Copy](https://github.com/donghaeum/java/wiki/Copy)
-
-- [Wrapper Class](https://github.com/donghaeum/java/wiki/Wrapper-Class)
 
 - [API](https://github.com/donghaeum/java/wiki/API)
 
@@ -62,6 +60,7 @@
 - [java.lang.Object](https://github.com/donghaeum/java/wiki/java.lang.Object)
 
 - [Static](https://github.com/donghaeum/java/wiki/Static)
+
 
 
 
