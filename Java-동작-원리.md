@@ -17,9 +17,9 @@
 
 
 
-
-### 함수형 프로그래밍(functional programming) 지원[JDK8/JDK1.8]
 ----
+### 함수형 프로그래밍(functional programming) 지원[JDK8/JDK1.8]
+
 - 람다식
 
     - filtering
@@ -36,9 +36,9 @@
 
 - multi threading을 사용할 수 있다.
 
-
-### **HelloWorld 만들기** 
 ----
+### **HelloWorld 만들기** 
+
 
 * HelloWorld.java 파일을 만들고
 
