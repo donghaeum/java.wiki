@@ -1,6 +1,6 @@
 ## 제너릭
 
- 1)전용타입 
+ 1) 전용타입 
 ```
    ArrayList list = new ArrayList(); 
    list.add(Object o);
