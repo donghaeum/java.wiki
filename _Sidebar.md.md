@@ -27,6 +27,8 @@
 
   - [생성자](https://github.com/donghaeum/java/wiki/%EC%83%9D%EC%84%B1%EC%9E%90)
 
+  - [예외처리](https://github.com/donghaeum/java/wiki/%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC)
+
 - [제어문](https://github.com/donghaeum/java/wiki/%EC%A0%9C%EC%96%B4%EB%AC%B8)
 
   - [If 문](https://github.com/donghaeum/java/wiki/If-%EB%AC%B8)
