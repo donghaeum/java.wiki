@@ -45,3 +45,35 @@
 * javac HelloWorld.java -> HelloWorld.class 실행파일(Bytecode)
 
 * 실행 java HelloWorld(.class)
+
+----
+
+### 주석
+
+- // : 한줄 주석
+
+```
+// sample text
+// sample text
+```
+
+- /* */ : 여러줄 주석
+```
+/*
+ * sample text
+ * 
+ * sample text
+ * 
+ * sample text
+ * sample text
+ */
+```
+
+- /** */ : API Document 만들 때 사용되는 주석
+```
+/**
+ * sample text
+ * sample text
+ * sample text
+ */
+```
