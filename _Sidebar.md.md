@@ -61,9 +61,6 @@
 
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 
-- [Jar](https://github.com/donghaeum/java/wiki/Jar)
-
-
 
 
 
