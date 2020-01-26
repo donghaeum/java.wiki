@@ -55,7 +55,6 @@
 
 - [Jar](https://github.com/donghaeum/java/wiki/Jar)
 
-- [Static](https://github.com/donghaeum/java/wiki/Static)
 
 
 
