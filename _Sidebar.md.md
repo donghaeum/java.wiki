@@ -54,6 +54,10 @@
 - [추상클래스](https://github.com/donghaeum/java/wiki/%EC%B6%94%EC%83%81-%ED%81%B4%EB%9E%98%EC%8A%A4)
 
 - [인터페이스](https://github.com/donghaeum/java/wiki/%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
+  
+  - [함수형 인터페이스](https://github.com/donghaeum/java/wiki/%ED%95%A8%EC%88%98%ED%98%95-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
+
+- [함수형 프로그래밍](https://github.com/donghaeum/java/wiki/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 
