@@ -10,8 +10,6 @@
 
 - [자바 동작 원리](https://github.com/donghaeum/java/wiki/Java-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
 
-  - [Main 메소드](https://github.com/donghaeum/java/wiki/Main-%EB%A9%94%EC%86%8C%EB%93%9C)
-
   - [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
 
   - [주석](https://github.com/donghaeum/java/wiki/%EC%A3%BC%EC%84%9D)
