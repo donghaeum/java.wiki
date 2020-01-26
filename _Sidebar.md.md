@@ -16,6 +16,8 @@
 
 - [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
 
+  - [Static](https://github.com/donghaeum/java/wiki/Static)
+
 - [객체지향 프로그래밍](https://github.com/donghaeum/java/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
   - [클래스](https://github.com/donghaeum/java/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4)
 
