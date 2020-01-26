@@ -41,6 +41,10 @@
 
   - [연산자](https://github.com/donghaeum/java/wiki/%EC%97%B0%EC%82%B0%EC%9E%90)
 
+- [상속](https://github.com/donghaeum/java/wiki/%EC%83%81%EC%86%8D)
+
+- [추상클래스](https://github.com/donghaeum/java/wiki/%EC%B6%94%EC%83%81-%ED%81%B4%EB%9E%98%EC%8A%A4)
+
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 
 - [접근 제한자](https://github.com/donghaeum/java/wiki/%EC%A0%91%EA%B7%BC-%EC%A0%9C%ED%95%9C%EC%9E%90)
