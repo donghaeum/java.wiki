@@ -21,6 +21,8 @@
 
   - [생성자](https://github.com/donghaeum/java/wiki/%EC%83%9D%EC%84%B1%EC%9E%90)
 
+  - [패키지](https://github.com/donghaeum/java/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80)
+
 - [Class](https://github.com/donghaeum/java/wiki/Class)
 
 - [제어문](https://github.com/donghaeum/java/wiki/%EC%A0%9C%EC%96%B4%EB%AC%B8)
@@ -42,8 +44,6 @@
   - [연산자](https://github.com/donghaeum/java/wiki/%EC%97%B0%EC%82%B0%EC%9E%90)
 
 - [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
-
-- [Package](https://github.com/donghaeum/java/wiki/Package)
 
 - [접근 제한자](https://github.com/donghaeum/java/wiki/%EC%A0%91%EA%B7%BC-%EC%A0%9C%ED%95%9C%EC%9E%90)
 
