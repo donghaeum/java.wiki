@@ -10,6 +10,8 @@
 
 - [자바 동작 원리](https://github.com/donghaeum/java/wiki/Java-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
 
+- [명명법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%AA%85%EB%B2%95)
+
 - [API](https://github.com/donghaeum/java/wiki/API)
 
 - [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
@@ -44,8 +46,6 @@
 - [상속](https://github.com/donghaeum/java/wiki/%EC%83%81%EC%86%8D)
 
 - [추상클래스](https://github.com/donghaeum/java/wiki/%EC%B6%94%EC%83%81-%ED%81%B4%EB%9E%98%EC%8A%A4)
-
-- [명령법](https://github.com/donghaeum/java/wiki/%EB%AA%85%EB%A0%B9%EB%B2%95)
 
 - [접근 제한자](https://github.com/donghaeum/java/wiki/%EC%A0%91%EA%B7%BC-%EC%A0%9C%ED%95%9C%EC%9E%90)
 
