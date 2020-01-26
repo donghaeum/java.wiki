@@ -15,13 +15,13 @@
 - [변수](https://github.com/donghaeum/java/wiki/%EB%B3%80%EC%88%98)
 
 - [객체지향 프로그래밍](https://github.com/donghaeum/java/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
-  - [메소드](https://github.com/donghaeum/java/wiki/Method)
+  - [클래스](https://github.com/donghaeum/java/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4)
 
-  - [생성자](https://github.com/donghaeum/java/wiki/%EC%83%9D%EC%84%B1%EC%9E%90)
+  - [메소드](https://github.com/donghaeum/java/wiki/Method)
 
   - [패키지](https://github.com/donghaeum/java/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80)
 
-- [Class](https://github.com/donghaeum/java/wiki/Class)
+  - [생성자](https://github.com/donghaeum/java/wiki/%EC%83%9D%EC%84%B1%EC%9E%90)
 
 - [제어문](https://github.com/donghaeum/java/wiki/%EC%A0%9C%EC%96%B4%EB%AC%B8)
 
