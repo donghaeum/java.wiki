@@ -57,7 +57,9 @@
 
 - [함수형 프로그래밍](https://github.com/donghaeum/java/wiki/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
 
-- [제너릭](https://github.com/donghaeum/java/wiki/Generic)
+- [제네릭](https://github.com/donghaeum/java/wiki/Generic)
+
+ - [스트림](https://github.com/donghaeum/java/wiki/%EC%8A%A4%ED%8A%B8%EB%A6%BC)
 
 - [메모리 4대 특징](https://github.com/donghaeum/java/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-4%EB%8C%80-%ED%8A%B9%EC%A7%95)
 
