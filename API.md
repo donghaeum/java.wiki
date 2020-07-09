@@ -8,7 +8,7 @@
     `http://www.medici.co.kr/bigdata/name/{id=1} O`
 
     `http://www.medici.co.kr/bigdata/{id=1} X`
-```
+```java
 method api
 class People {
    private String name;
