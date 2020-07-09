@@ -1,7 +1,7 @@
 ## 제네릭
 
  1) 전용타입 
-```
+```java
    ArrayList list = new ArrayList(); 
    list.add(Object o);
    Object o = list.get(i); 
@@ -30,7 +30,7 @@
    . 개발 코드에서는 타입 파라미터 자리에 구체적인 타입을 지정해야 한다.
 
  - 제네릭 타입을 사용하지 않을때 
-```
+```java
    public class Box{
        private Object object;
        public void set(Object object){
@@ -46,7 +46,7 @@
    String str = (String)box.get();
 ```
  - 제네릭 타입을 사용할 때 
-```
+```java
    public class Box<T>{
        private T t; 
        public T get(){
@@ -79,7 +79,7 @@
 
 `interface IB<K,V,...>{}`
 
-```
+```java
 public class Product<T,M>{
 	private T kind;
 	private M model;
@@ -123,7 +123,7 @@ public class Product<T,M>{
 
   . `Box<Integer> box = boxing(100);`          // 타입 파라미터를 Integer로 추정
 
-```
+```java
 public class Box<T>{
 	private T t; 
 
@@ -135,7 +135,7 @@ public class Box<T>{
 	}
 }
 ```
-```
+```java
 public class Util{
 	public static <T> Box<T> boxing(T t){
 	   Box<T> box = new Box<T>();
@@ -164,14 +164,14 @@ public class Util{
    - 메소드의 중괄{}안에서 타입 파라미터 변수로 사용 가능한 것은 상위 타입의 멤버(필드, 메소드)로 제한된다. 
 
    - 하위 타입에만 있는 필드와 메소드는 사용할 수 없다. 
-```
+```java
 public <T extends Number> int compare(T t1, T t2){
       double v1 = t1.doubleValue();  //Number클래스에 있는 doubleValue() 메소드 사용가능
       double v2 = t2.doubleValue(); 
       return Double.compare(v1,v2);
 }
 ```
-```
+```java
            O
            |
            P
