@@ -11,7 +11,7 @@
 
 ### 메소드의 구조
 
-```
+```java
 public 리턴자료형 메소드명(입력자료형1 입력변수1, 입력자료형2 입력변수2, ...) {
     ...    
     return 리턴값;  // 리턴자료형이 void 인 경우에는 return 문이 필요없다.
@@ -19,20 +19,20 @@ public 리턴자료형 메소드명(입력자료형1 입력변수1, 입력자료
 ```
 
 #### return 값이 있는 경우
-```
+```java
 int count(){
   int cup = 1000/100;
   return cup;
 }
 ```
-```
+```java
 int count(){
   return 1;
 }
 ```
 
 #### return 값이 없는 경우
-```
+```java
 void isSarangOK(){
   System.out.println("...");
 }
