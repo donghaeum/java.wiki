@@ -64,13 +64,13 @@
 
 - // : 한줄 주석
 
-```
+```java
 // sample text
 // sample text
 ```
 
 - /* */ : 여러줄 주석
-```
+```java
 /*
  * sample text
  * 
@@ -82,7 +82,7 @@
 ```
 
 - /** */ : API Document 만들 때 사용되는 주석
-```
+```java
 /**
  * sample text
  * sample text
